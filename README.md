@@ -1,0 +1,2 @@
+# PierwszeRepoZST
+Adam Bryl
